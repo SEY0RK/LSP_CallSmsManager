@@ -199,7 +199,7 @@ public final class SelfCheck {
         }
         return "root 已通，但模块没应答 → 依次检查：\n"
                 + "① LSPosed 里「通话短信工具箱」是否已启用（不是只装了）；\n"
-                + "② 作用域是否勾了 com.android.providers.telephony 和 com.android.providers.contacts；\n"
+                + "② 作用域是否勾了 com.android.providers.telephony 和 com.samsung.android.providers.contacts（三星通话记录）；\n"
                 + "③ 勾完必须重启手机（或点本页「重启短信/通话服务」——注意两个 provider 实际跑在 "
                 + "com.android.phone / android.process.acore 里，进程名和包名不一样）；\n"
                 + "④ 仍不行：LSPosed → 日志，搜 FTQCallSms。正常应依次出现 module_loaded → "
