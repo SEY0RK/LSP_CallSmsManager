@@ -3,16 +3,16 @@ package io.github.fangtianq.callsms.core;
 /**
  * 两类目标数据：通话记录 / 短信记录。
  *
- * 列名以 AOSP 为准，小米/HyperOS 在这两张表上基本保持 AOSP 结构（会多几列，但我们不去碰）。
+ * 列名以 AOSP 为准，三星 One UI 保持 AOSP 结构；区别是通话记录 provider 换成了 com.samsung.android.providers.contacts。本分支为三星 Galaxy Z Fold6 专用适配版。
  */
 public enum Target {
 
     CALL(
             "通话记录",
-            "com.android.providers.contacts",
+            "com.samsung.android.providers.contacts",
             "android.process.acore",
-            "com.android.providers.contacts",
-            "com.android.providers.contacts.CallLogProvider",
+            "com.samsung.android.providers.contacts",
+            "com.samsung.android.providers.contacts.SamsungCallLogProvider",
             "content://call_log/calls",
             "number",
             "date",
